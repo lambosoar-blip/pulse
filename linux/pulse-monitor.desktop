@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Pulse
+Comment=See what your PC is doing and check its health
+Exec=pulse-monitor
+Icon=pulse-monitor
+Categories=System;Monitor;
+Keywords=activity;monitor;task manager;temperature;health;
+StartupWMClass=pulse-monitor
